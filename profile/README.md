@@ -2,7 +2,7 @@
 
 BRTMap 由智石科技维护，面向开发者和系统集成商提供室内地图、定位与导航 SDK，帮助团队构建可交互的室内地图和空间可视化应用。
 
-**[在线体验][demo] · [JavaScript API 文档][docs] · [地图服务咨询][email]**
+**[室内地图开发示例][examples] · [在线体验][demo] · [JavaScript API 文档][docs] · [地图服务咨询][email]**
 
 ## 从这里开始
 
@@ -25,12 +25,14 @@ BRTMap 由智石科技维护，面向开发者和系统集成商提供室内地�
 
 BRTMap is maintained by BrightBeacon (智石科技). It provides indoor mapping, positioning, and navigation SDKs for building interactive floor maps, indoor wayfinding, and spatial visualization applications.
 
+- **Find examples.** Browse the [Indoor Map Examples repository][examples] for floor switching, POI search, multi-floor routing, simulated navigation, and spatial visualization.
 - **Explore.** Try the [live examples][demo] for indoor maps and map interactions.
 - **Build.** Use the [JavaScript map API][map] for floor switching, point-of-interest search, and indoor routing. See the [developer docs][docs] for positioning and navigation integration.
 - **Bring your own building.** [Contact us][email] about floor plan conversion, routing, and live positioning for your site. Include your use case, building and floor counts, and positioning requirements.
 
 **[Company website][website] · [Developer documentation][docs] · [developer@brtbeacon.com][email]**
 
+[examples]: https://github.com/BRTMap/indoor-map-examples
 [demo]: https://help.brtmap.com/online-example-threejs/index.html
 [docs]: https://help.brtmap.com/
 [map]: https://help.brtmap.com/docs/js/brtmap/BRTMAP.html
