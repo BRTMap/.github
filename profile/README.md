@@ -21,6 +21,12 @@ BRTMap 由智石科技维护，面向开发者和系统集成商提供室内地�
 
 开源项目发布后，应用代码的许可将列在各仓库中。SDK、地图数据和在线服务适用各自的授权条款。
 
+## 联系方式
+
+如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com][email]，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
+
+<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信添加好友二维码" width="240" />
+
 ## English
 
 BRTMap is maintained by BrightBeacon (智石科技). It provides indoor mapping, positioning, and navigation SDKs for building interactive floor maps, indoor wayfinding, and spatial visualization applications.
@@ -30,11 +36,11 @@ BRTMap is maintained by BrightBeacon (智石科技). It provides indoor mapping,
 - **Build.** Use the [JavaScript map API][map] for floor switching, point-of-interest search, and indoor routing. See the [developer docs][docs] for positioning and navigation integration.
 - **Bring your own building.** [Contact us][email] about floor plan conversion, routing, and live positioning for your site. Include your use case, building and floor counts, and positioning requirements.
 
-**[Company website][website] · [Developer documentation][docs] · [developer@brtbeacon.com][email]**
+**[Company website][website] · [Developer documentation][docs] · [cloud@brtbeacon.com][email]**
 
 [examples]: https://github.com/BRTMap/indoor-map-examples
 [demo]: https://help.brtmap.com/online-example-threejs/index.html
 [docs]: https://help.brtmap.com/
 [map]: https://help.brtmap.com/docs/js/brtmap/BRTMAP.html
 [website]: https://www.brtbeacon.com/
-[email]: mailto:developer@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry
+[email]: mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry
