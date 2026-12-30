@@ -1,6 +1,6 @@
 # BRTMap 智石室内地图开放平台
 
-[English](https://github.com/BRTMap/.github/blob/main/profile/README.en.md) · [在线体验](https://github.com/BRTMap/indoor-map-examples#demos) · [Vue 3 示例源码](https://github.com/BRTMap/indoor-map-examples) · [开发文档](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [项目咨询](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project)
+[English](https://github.com/BRTMap/.github/blob/main/profile/README.en.md) · [在线体验](https://github.com/BRTMap/indoor-map-examples#demos) · [Vue 3 示例源码](https://github.com/BRTMap/indoor-map-examples) · [开发文档](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html)
 
 智石科技为医院、展馆、商场和文旅场馆提供室内地图、定位与导航服务。选择下面任一场景，无需登录 GitHub 即可在浏览器里体验。
 
@@ -36,7 +36,7 @@
 
 ## 项目咨询
 
-[cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project) · 请说明场馆类型、楼栋和楼层数量、目标终端以及是否需要实时定位。
+如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry)，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
 
 <img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信联系智石科技" width="164">
 

@@ -1,6 +1,6 @@
 # BRTMap indoor mapping and navigation
 
-[简体中文](https://github.com/BRTMap/.github/blob/main/profile/README.md) · [Live demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos) · [Vue 3 source](https://github.com/BRTMap/indoor-map-examples) · [Developer docs](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [Contact](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project)
+[简体中文](https://github.com/BRTMap/.github/blob/main/profile/README.md) · [Live demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos) · [Vue 3 source](https://github.com/BRTMap/indoor-map-examples) · [Developer docs](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html)
 
 BrightBeacon builds indoor maps, positioning and wayfinding tools for hospitals, exhibitions, retail and visitor attractions. Open any example below in your browser without a GitHub account.
 
@@ -36,6 +36,6 @@ The [general sample app](https://github.com/BRTMap/indoor-map-examples) uses the
 
 ## Project inquiries
 
-[cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project) · Include the venue type, number of buildings and floors, target devices and whether you need live positioning.
+For indoor mapping, multi-floor routing or on-site positioning, email [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry) or scan the QR code below to add us on WeChat. In your friend request, include **BRTMap + project type**, for example, “BRTMap exhibition guide”.
 
 <img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Contact BrightBeacon on WeChat" width="164">
