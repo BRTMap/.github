@@ -34,11 +34,13 @@
 
 [通用示例源码](https://github.com/BRTMap/indoor-map-examples)采用 [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE)。行业演示可公开体验，行业源码访问需授权。SDK、地图数据和在线服务分别适用各自的授权条款。
 
-## 项目咨询
+<a name="项目咨询"></a>
 
-如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry)，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
+## 联系方式
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信联系智石科技" width="164">
+如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com)，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
+
+<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信添加好友二维码" width="240" />
 
 ## English
 

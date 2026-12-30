@@ -34,8 +34,10 @@ For a new map, start with CAD drawings or floor plans and identify connections b
 
 The [general sample app](https://github.com/BRTMap/indoor-map-examples) uses the [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE). Industry demos are public. Access to their source requires authorization. SDKs, map data and online services have separate terms.
 
-## Project inquiries
+<a name="project-inquiries"></a>
 
-For indoor mapping, multi-floor routing or on-site positioning, email [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry) or scan the QR code below to add us on WeChat. In your friend request, include **BRTMap + project type**, for example, “BRTMap exhibition guide”.
+## Contact
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Contact BrightBeacon on WeChat" width="164">
+For indoor mapping, multi-floor routing or on-site positioning, email [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com) or scan the QR code below to add us on WeChat. In your friend request, include **BRTMap + project type**, for example, “BRTMap exhibition guide”.
+
+<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Scan to add us on WeChat" width="240" />
