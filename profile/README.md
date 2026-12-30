@@ -1,46 +1,45 @@
-# BRTMap | 智石室内地图开放平台
+# BRTMap 智石室内地图开放平台
 
-BRTMap 由智石科技维护，面向开发者和系统集成商提供室内地图、定位与导航 SDK，帮助团队构建可交互的室内地图和空间可视化应用。
+[English](https://github.com/BRTMap/.github/blob/main/profile/README.en.md) · [在线体验](https://github.com/BRTMap/indoor-map-examples#demos) · [Vue 3 示例源码](https://github.com/BRTMap/indoor-map-examples) · [开发文档](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [项目咨询](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project)
 
-**[室内地图开发示例][examples] · [在线体验][demo] · [JavaScript API 文档][docs] · [地图服务咨询][email]**
+智石科技为医院、展馆、商场和文旅场馆提供室内地图、定位与导航服务。选择下面任一场景，无需登录 GitHub 即可在浏览器里体验。
 
-## 从这里开始
+## 按场景体验
 
-| 我想实现 | 开发入口 |
+| 在线体验 | 可以试什么 |
 | --- | --- |
-| 在网页加载室内地图、切换楼层和添加标记 | [室内地图 JavaScript API][map] |
-| 搜索科室、店铺或展位，规划室内路线 | [室内搜索与路线规划][map] |
-| 体验地图交互与可视化示例 | [在线开发体验][demo] |
-| 接入室内定位或导航能力 | [定位与导航开发文档][docs] |
+| [通用室内导航](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/index.html) | 搜索店铺或公共设施，手选起点，预览跨楼层路线并启动模拟导航。 |
+| [医院导诊](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html) | 按科室和楼层筛选，试搜「儿科中心」，将 F1 的诊区设为终点。 |
+| [会展导览](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html) | 搜索展位、展厅或出入口，试搜「1号馆」并查看所在楼层。 |
+| [会展导引屏](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/kiosk/index.html) | 在触摸屏查餐饮和服务设施，规划路线后扫码带到手机。 |
+| [商场电子导购](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html) | 按区域、楼层、品类或首字母找店，试搜 NIKE 并查看门店位置。 |
+| [停车场反向寻车](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-parking-navigation/index.html) | 输入部分车牌查看 5 条模拟结果，输入完整车牌看详情，将车位设为终点。 |
+| [文旅语音导览](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-audio-guide/index.html) | 在地图上找观鸟屋、实验区和缓冲区。随行讲解需要配置音频与现场触发条件。 |
+| [通用横屏](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-kiosk/landscape/index.html) | 按品牌查门店，从固定安装点规划路线，扫码转到手机。 |
+| [通用竖屏](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-kiosk/portrait/index.html) | 在竖屏上浏览分类、查找公共设施，打开详情并查看到达路线。 |
 
-通过在线示例了解地图效果，接入自己的建筑时，请准备建筑 ID 和地图访问令牌。现场定位和正式导航的接入条件取决于项目场景。
+**第一次体验导航**　先手选起点和终点，即可预览路线。实时定位需要现场服务。寻车演示使用模拟车辆信息。
 
-## 在自己的建筑中使用 BRTMap
+<p align="center">
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/hospital-directory.jpg" alt="医院导诊" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/exhibition-mobile.jpg" alt="会展导览" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/mall-map.jpg" alt="商场电子导购" width="24%"></a>
+</p>
 
-医院导诊、展馆展位导览、商场导购和园区地图可视化，都可以从地图、楼层和兴趣点开始。如果你已有 CAD 或楼层平面图，可以联系智石科技，沟通室内地图制作、路网配置、定位接入及地图更新需求。来信附上项目类型、楼栋和楼层数量，以及是否需要实时定位，便于评估接入方案。
+## 接入自己的建筑
 
-开源项目发布后，应用代码的许可将列在各仓库中。SDK、地图数据和在线服务适用各自的授权条款。
+有 CAD 或平面图时，可先评估地图制作和跨楼层通道。已有业务系统时，请准备一份科室、展位或门店编号与地点的对应示例。
 
-## 联系方式
+[地图 API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [室内定位](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK 交互示例](https://help.brtmap.com/online-example-threejs/index.html) · [智石科技官网](https://brtbeacon.cn/)
 
-如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com][email]，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
+[通用示例源码](https://github.com/BRTMap/indoor-map-examples)采用 [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE)。行业演示可公开体验，行业源码访问需授权。SDK、地图数据和在线服务分别适用各自的授权条款。
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信添加好友二维码" width="240" />
+## 项目咨询
+
+[cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project) · 请说明场馆类型、楼栋和楼层数量、目标终端以及是否需要实时定位。
+
+<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信联系智石科技" width="164">
 
 ## English
 
-BRTMap is maintained by BrightBeacon (智石科技). It provides indoor mapping, positioning, and navigation SDKs for building interactive floor maps, indoor wayfinding, and spatial visualization applications.
-
-- **Find examples.** Browse the [Indoor Map Examples repository][examples] for floor switching, POI search, multi-floor routing, simulated navigation, and spatial visualization.
-- **Explore.** Try the [live examples][demo] for indoor maps and map interactions.
-- **Build.** Use the [JavaScript map API][map] for floor switching, point-of-interest search, and indoor routing. See the [developer docs][docs] for positioning and navigation integration.
-- **Bring your own building.** [Contact us][email] about floor plan conversion, routing, and live positioning for your site. Include your use case, building and floor counts, and positioning requirements.
-
-**[Company website][website] · [Developer documentation][docs] · [cloud@brtbeacon.com][email]**
-
-[examples]: https://github.com/BRTMap/indoor-map-examples
-[demo]: https://help.brtmap.com/online-example-threejs/index.html
-[docs]: https://help.brtmap.com/
-[map]: https://help.brtmap.com/docs/js/brtmap/BRTMAP.html
-[website]: https://www.brtbeacon.com/
-[email]: mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry
+Explore interactive floor maps, POI search and multi-floor wayfinding. Try the [hospital guide](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html), [booth finder](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html), [mall directory](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html) or [car finder](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-parking-navigation/index.html). See the [English guide](https://github.com/BRTMap/.github/blob/main/profile/README.en.md) for all nine demos and integration options.

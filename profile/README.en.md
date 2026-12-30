@@ -1,0 +1,41 @@
+# BRTMap indoor mapping and navigation
+
+[简体中文](https://github.com/BRTMap/.github/blob/main/profile/README.md) · [Live demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos) · [Vue 3 source](https://github.com/BRTMap/indoor-map-examples) · [Developer docs](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [Contact](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project)
+
+BrightBeacon builds indoor maps, positioning and wayfinding tools for hospitals, exhibitions, retail and visitor attractions. Open any example below in your browser without a GitHub account.
+
+## Choose a demo
+
+| Open a demo | What to try |
+| --- | --- |
+| [Indoor navigation](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/index.html) | Search for a shop or amenity, pick a start, then preview and simulate a route between floors. |
+| [Hospital wayfinding](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html) | Filter by department and floor. Search for 儿科中心 (pediatrics) and set the F1 clinic as the destination. |
+| [Exhibition guide](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html) | Find a booth, hall or entrance. Try 1号馆 (Hall 1) and check the floor. |
+| [Exhibition kiosk](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/kiosk/index.html) | Find dining or amenities on the touchscreen. Plan a route and scan its QR code to continue on a phone. |
+| [Mall directory](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html) | Browse by area, floor, category or initial. Search for NIKE and locate a store on the map. |
+| [Car finder](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-parking-navigation/index.html) | Enter part of a plate for five simulated matches or a full plate for details. Route to the parking space. |
+| [Audio guide](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-audio-guide/index.html) | Explore bird hides, research areas and buffer zones. Automatic playback requires configured audio and on-site triggers. |
+| [Landscape kiosk](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-kiosk/landscape/index.html) | Look up a store, plan a route from the installed screen and scan to continue on mobile. |
+| [Portrait kiosk](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-kiosk/portrait/index.html) | Browse categories, look up amenities and open directions from a place detail page. |
+
+**First visit**　Pick both endpoints to preview a route. Live positioning needs on-site services. Vehicle records in the car finder are simulated.
+
+<p align="center">
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/hospital-directory.jpg" alt="Hospital wayfinding" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/exhibition-mobile.jpg" alt="Exhibition guide" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/mall-map.jpg" alt="Mall directory" width="24%"></a>
+</p>
+
+## Bring your own building
+
+For a new map, start with CAD drawings or floor plans and identify connections between floors. For an existing system, include an example of how department, booth or store IDs correspond to locations.
+
+[Map API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [Positioning](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK playground](https://help.brtmap.com/online-example-threejs/index.html) · [BrightBeacon](https://brtbeacon.cn/)
+
+The [general sample app](https://github.com/BRTMap/indoor-map-examples) uses the [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE). Industry demos are public. Access to their source requires authorization. SDKs, map data and online services have separate terms.
+
+## Project inquiries
+
+[cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20Project) · Include the venue type, number of buildings and floors, target devices and whether you need live positioning.
+
+<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Contact BrightBeacon on WeChat" width="164">
