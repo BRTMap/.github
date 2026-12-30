@@ -32,7 +32,11 @@
 
 [地图 API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [室内定位](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK 交互示例](https://help.brtmap.com/online-example-threejs/index.html) · [智石科技官网](https://brtbeacon.cn/)
 
-[通用示例源码](https://github.com/BRTMap/indoor-map-examples)采用 [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE)。行业演示可公开体验，行业源码访问需授权。SDK、地图数据和在线服务分别适用各自的授权条款。
+## 开源示例
+
+[通用移动端](https://github.com/BRTMap/indoor-map-examples)和以下五个行业示例的原创应用源码均已按 [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE) 开源。SDK、地图数据和在线服务分别适用各自的授权条款。
+
+[医院导诊](https://github.com/BRTMap/hospital-indoor-navigation) · [会展导览](https://github.com/BRTMap/exhibition-indoor-map) · [商场电子导购](https://github.com/BRTMap/mall-indoor-map) · [文旅语音导览](https://github.com/BRTMap/indoor-audio-guide) · [停车场反向寻车](https://github.com/BRTMap/indoor-parking-navigation)
 
 <a name="项目咨询"></a>
 
