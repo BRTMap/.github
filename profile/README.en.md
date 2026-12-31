@@ -1,8 +1,27 @@
-# BRTMap indoor mapping and navigation
+# BRTMap · Indoor maps and wayfinding
 
-[简体中文](https://github.com/BRTMap/.github/blob/main/profile/README.md) · [Live demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos) · [Vue 3 source](https://github.com/BRTMap/indoor-map-examples) · [Developer docs](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html)
+BrightBeacon builds indoor maps and navigation tools. Choose a preview to find a clinic, a booth or a store in your browser. No sign-in is needed.
 
-BrightBeacon builds indoor maps, positioning and wayfinding tools for hospitals, exhibitions, retail and visitor attractions. Open any example below in your browser without a GitHub account.
+**[Explore all 9 demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos)** · **[Discuss a project on WeChat](#contact)** · [简体中文](https://github.com/BRTMap/.github/blob/main/profile/README.md)
+
+| [Hospital directory](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html) | [Booth search](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html) | [Mall directory](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html) |
+| :---: | :---: | :---: |
+| <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/demos/hospital-directory.jpg" alt="Hospital wayfinding" width="148"></a> | <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/demos/exhibition-mobile.jpg" alt="Exhibition guide" width="148"></a> | <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/demos/mall-map.jpg" alt="Mall directory" width="148"></a> |
+
+**Selected BrightBeacon partners** · [More partners](https://brtbeacon.cn/next/about#partners)
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/readme/partners/brand-03.jpg" width="110" alt="Wanda Plaza"></td>
+    <td align="center" width="25%"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/readme/partners/brand-35.jpg" width="91" alt="Singapore Changi Airport"></td>
+    <td align="center" width="25%"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/readme/partners/shenzhen-world.png" width="110" alt="Shenzhen World Exhibition and Convention Center"></td>
+    <td align="center" width="25%"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/readme/partners/brand-74.jpg" width="91" alt="Huawei"></td>
+  </tr>
+</table>
+
+[BrightBeacon](https://brtbeacon.cn/next/about) · [Indoor navigation](https://brtbeacon.cn/next/nav_h5) · [Navigation demo](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/indoor-map-examples/index.html)
+
+[Vue 3 source](https://github.com/BRTMap/indoor-map-examples) · [Developer docs](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html)
 
 ## Choose a demo
 
