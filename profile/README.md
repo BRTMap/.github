@@ -21,9 +21,9 @@
 **第一次体验导航**　先手选起点和终点，即可预览路线。实时定位需要现场服务。寻车演示使用模拟车辆信息。
 
 <p align="center">
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/hospital-directory.jpg" alt="医院导诊" width="24%"></a>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/exhibition-mobile.jpg" alt="会展导览" width="24%"></a>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/mall-map.jpg" alt="商场电子导购" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/demos/hospital-directory.jpg" alt="医院导诊" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/exhibition-indoor-map/mobile/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/demos/exhibition-mobile.jpg" alt="会展导览" width="24%"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/mall-indoor-map/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/demos/mall-map.jpg" alt="商场电子导购" width="24%"></a>
 </p>
 
 ## 接入自己的建筑
@@ -44,7 +44,7 @@
 
 如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com)，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信添加好友二维码" width="240" />
+<img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/indoor-map-examples/docs/readme/wechat.png" alt="微信添加好友二维码" width="240" />
 
 ## English
 
