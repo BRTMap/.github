@@ -25,6 +25,12 @@ BrightBeacon builds indoor maps and navigation tools. Choose a preview to find a
 
 [Map API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [Positioning](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK playground](https://help.brtmap.com/online-example-threejs/index.html) · [BrightBeacon](https://brtbeacon.cn/)
 
+## BrightBeacon indoor positioning SDKs
+
+To show a visitor’s live position and floor on an indoor map, start with the native SDKs and sample projects on [BrightBeacon](https://github.com/BrightBeacon). The Android and iOS guides cover map and positioning libraries, Bluetooth permissions and location access. Beacon-based positioning also requires a venue map and beacons installed on site.
+
+[Android positioning SDK](https://github.com/BrightBeacon/IndoorPositionSDK-Android) · [iOS positioning SDK](https://github.com/BrightBeacon/IndoorPositionSDK-IOS) · [Flutter iBeacon and BLE scanning example](https://github.com/BrightBeacon/BrightBeacon_flutter_SDK)
+
 ## Open-source examples
 
 The [general mobile app](https://github.com/BRTMap/indoor-map-examples) and the five industry examples below are open source under the [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE). SDKs, map data and online services have separate terms.

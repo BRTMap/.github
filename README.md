@@ -25,6 +25,12 @@
 
 [地图 API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [室内定位](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK 交互示例](https://help.brtmap.com/online-example-threejs/index.html) · [智石科技官网](https://brtbeacon.cn/)
 
+## BrightBeacon 室内定位 SDK
+
+要在手机应用中用「我的位置」作为导航起点，可参考 [BrightBeacon](https://github.com/BrightBeacon) 提供的智石室内定位 SDK 和示例工程。Android 和 iOS 接入指南介绍了如何引入地图与定位库、配置蓝牙和定位权限。使用蓝牙信标定位时，还需准备场馆地图并在现场部署信标。
+
+[Android 定位 SDK](https://github.com/BrightBeacon/IndoorPositionSDK-Android) · [iOS 定位 SDK](https://github.com/BrightBeacon/IndoorPositionSDK-IOS) · [Flutter iBeacon 与 BLE 扫描示例](https://github.com/BrightBeacon/BrightBeacon_flutter_SDK)
+
 ## 开源示例
 
 [通用移动端](https://github.com/BRTMap/indoor-map-examples)和以下五个行业示例的原创应用源码均已按 [Apache License 2.0](https://github.com/BRTMap/indoor-map-examples/blob/main/LICENSE) 开源。SDK、地图数据和在线服务分别适用各自的授权条款。
